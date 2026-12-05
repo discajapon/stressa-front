@@ -85,7 +85,7 @@ Si el servidor del LLM no responde, `tick` avisa una sola vez en Discord y deja 
 
 ### Bot de Discord
 
-`reparto-bot` registra `/cambiar <url>` en cada servidor donde está. Solo el dueño del servidor puede usarlo.
+`reparto-bot` registra `/cambiar <url>` en cada servidor donde está. Cualquier miembro del servidor puede usarlo.
 
 ## Despliegue
 
